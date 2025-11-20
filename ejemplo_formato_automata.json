@@ -1,0 +1,31 @@
+{
+  "nombre": "EjemploAutomata",
+  "regex": "(a|b)*ab",
+  "alfabeto": ["a", "b"],
+  "estado_inicial": "q0",
+  "estados_aceptacion": ["q2"],
+  "transiciones": [
+    {"origen": "q0", "simbolo": "a", "destino": "q1"},
+    {"origen": "q0", "simbolo": "b", "destino": "q0"},
+    {"origen": "q1", "simbolo": "a", "destino": "q1"},
+    {"origen": "q1", "simbolo": "b", "destino": "q2"},
+    {"origen": "q2", "simbolo": "a", "destino": "q1"},
+    {"origen": "q2", "simbolo": "b", "destino": "q0"}
+  ],
+  "ejemplos": {
+    "": false,
+    "a": false,
+    "b": false,
+    "ab": true,
+    "aab": true,
+    "bab": true,
+    "abab": true,
+    "aaab": true,
+    "bbab": true,
+    "ba": false,
+    "aba": false,
+    "abb": false,
+    "baa": false
+  }
+}
+
